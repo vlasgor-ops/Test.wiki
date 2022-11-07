@@ -6,4 +6,6 @@ Welcome to the Test wiki!
 
 [README.MD](README.MD)
 
+![Картинка](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwGWD75fUI_ePee9IMmTiYe2-TDcL6y-ciKxaSJ3u9&s)
+
 
